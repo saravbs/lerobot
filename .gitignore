@@ -176,3 +176,43 @@ outputs/
 *.urdf
 *.xml
 *.part
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Training outputs
+outputs/
+checkpoints/
+wandb/
+runs/
+logs/
+*.log
+
+# Datasets and large artifacts
+datasets/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.mp4
+
+# System files
+.DS_Store
+Thumbs.db
