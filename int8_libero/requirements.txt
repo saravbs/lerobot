@@ -1,0 +1,5 @@
+# Install in the same Python environment used for LeRobot LIBERO evaluation.
+brevitas==0.13.4
+triton>=3.4.0
+safetensors
+nvidia-ml-py>=12.535.133
